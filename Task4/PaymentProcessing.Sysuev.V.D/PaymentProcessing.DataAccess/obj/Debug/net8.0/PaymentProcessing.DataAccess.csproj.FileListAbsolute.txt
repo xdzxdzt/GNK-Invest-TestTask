@@ -1,0 +1,16 @@
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\bin\Debug\net8.0\PaymentProcessing.DataAccess.deps.json
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\bin\Debug\net8.0\PaymentProcessing.DataAccess.dll
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\bin\Debug\net8.0\PaymentProcessing.DataAccess.pdb
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\bin\Debug\net8.0\PaymentProcessing.Core.dll
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\bin\Debug\net8.0\PaymentProcessing.Core.pdb
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\obj\Debug\net8.0\PaymentProcessing.DataAccess.csproj.AssemblyReference.cache
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\obj\Debug\net8.0\PaymentProcessing.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\obj\Debug\net8.0\PaymentProcessing.DataAccess.AssemblyInfoInputs.cache
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\obj\Debug\net8.0\PaymentProcessing.DataAccess.AssemblyInfo.cs
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\obj\Debug\net8.0\PaymentProcessing.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\obj\Debug\net8.0\PaymentProcessing.DataAccess.sourcelink.json
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\obj\Debug\net8.0\PaymentP.5669D595.Up2Date
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\obj\Debug\net8.0\PaymentProcessing.DataAccess.dll
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\obj\Debug\net8.0\refint\PaymentProcessing.DataAccess.dll
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\obj\Debug\net8.0\PaymentProcessing.DataAccess.pdb
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.DataAccess\obj\Debug\net8.0\ref\PaymentProcessing.DataAccess.dll

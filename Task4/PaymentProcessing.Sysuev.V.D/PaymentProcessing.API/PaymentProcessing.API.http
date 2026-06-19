@@ -1,0 +1,25 @@
+@host = http://localhost:5307
+
+### Добавить плановый платеж за январь
+POST {{host}}/api/payments/schedule
+Content-Type: application/json
+
+{
+  "plannedDate": "2025-01-22",
+  "plannedAmount": 5000.00
+}
+
+### Зарегистрировать поступление
+# Замените scheduleItemId на id из ответа предыдущего запроса.
+POST {{host}}/api/payments/receipts
+Content-Type: application/json
+
+{
+  "scheduleItemId": "00000000-0000-0000-0000-000000000000",
+  "amount": 5000.00,
+  "receivedAt": "2025-01-22T10:00:00Z"
+}
+
+### Получить таблицу на 22 марта 2025 года
+GET {{host}}/api/payments/table?asOfDate=2025-03-22
+Accept: application/json

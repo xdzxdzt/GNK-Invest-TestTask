@@ -1,0 +1,13 @@
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.Core\bin\Debug\net8.0\PaymentProcessing.Core.deps.json
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.Core\bin\Debug\net8.0\PaymentProcessing.Core.dll
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.Core\bin\Debug\net8.0\PaymentProcessing.Core.pdb
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.Core\obj\Debug\net8.0\PaymentProcessing.Core.csproj.AssemblyReference.cache
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.Core\obj\Debug\net8.0\PaymentProcessing.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.Core\obj\Debug\net8.0\PaymentProcessing.Core.AssemblyInfoInputs.cache
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.Core\obj\Debug\net8.0\PaymentProcessing.Core.AssemblyInfo.cs
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.Core\obj\Debug\net8.0\PaymentProcessing.Core.csproj.CoreCompileInputs.cache
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.Core\obj\Debug\net8.0\PaymentProcessing.Core.sourcelink.json
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.Core\obj\Debug\net8.0\PaymentProcessing.Core.dll
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.Core\obj\Debug\net8.0\refint\PaymentProcessing.Core.dll
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.Core\obj\Debug\net8.0\PaymentProcessing.Core.pdb
+C:\Users\r4zyj\OneDrive\Документы\vs\TestTask.Rosa.Sysuev.V.D\PaymentProcessing.Sysuev.V.D\PaymentProcessing.Core\obj\Debug\net8.0\ref\PaymentProcessing.Core.dll

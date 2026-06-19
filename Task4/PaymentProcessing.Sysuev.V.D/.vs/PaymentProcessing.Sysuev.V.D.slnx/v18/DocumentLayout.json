@@ -1,0 +1,377 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.dataaccess\\migrations\\20260618233744_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|solutionrelative:paymentprocessing.dataaccess\\migrations\\20260618233744_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.dataaccess\\migrations\\paymentdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|solutionrelative:paymentprocessing.dataaccess\\migrations\\paymentdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.dataaccess\\repositories\\paymentreceiptrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|solutionrelative:paymentprocessing.dataaccess\\repositories\\paymentreceiptrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC78C83A-BF6A-D72F-F7E1-55A2B5AA7CE9}|PaymentProcessing.API\\PaymentProcessing.API.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DC78C83A-BF6A-D72F-F7E1-55A2B5AA7CE9}|PaymentProcessing.API\\PaymentProcessing.API.csproj|solutionrelative:paymentprocessing.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC78C83A-BF6A-D72F-F7E1-55A2B5AA7CE9}|PaymentProcessing.API\\PaymentProcessing.API.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC78C83A-BF6A-D72F-F7E1-55A2B5AA7CE9}|PaymentProcessing.API\\PaymentProcessing.API.csproj|solutionrelative:paymentprocessing.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC78C83A-BF6A-D72F-F7E1-55A2B5AA7CE9}|PaymentProcessing.API\\PaymentProcessing.API.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC78C83A-BF6A-D72F-F7E1-55A2B5AA7CE9}|PaymentProcessing.API\\PaymentProcessing.API.csproj|solutionrelative:paymentprocessing.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC78C83A-BF6A-D72F-F7E1-55A2B5AA7CE9}|PaymentProcessing.API\\PaymentProcessing.API.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.api\\contracts\\responses\\paymenttablerowresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC78C83A-BF6A-D72F-F7E1-55A2B5AA7CE9}|PaymentProcessing.API\\PaymentProcessing.API.csproj|solutionrelative:paymentprocessing.api\\contracts\\responses\\paymenttablerowresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC78C83A-BF6A-D72F-F7E1-55A2B5AA7CE9}|PaymentProcessing.API\\PaymentProcessing.API.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.api\\contracts\\requests\\registerpaymentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC78C83A-BF6A-D72F-F7E1-55A2B5AA7CE9}|PaymentProcessing.API\\PaymentProcessing.API.csproj|solutionrelative:paymentprocessing.api\\contracts\\requests\\registerpaymentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC78C83A-BF6A-D72F-F7E1-55A2B5AA7CE9}|PaymentProcessing.API\\PaymentProcessing.API.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.api\\contracts\\requests\\createscheduleitemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC78C83A-BF6A-D72F-F7E1-55A2B5AA7CE9}|PaymentProcessing.API\\PaymentProcessing.API.csproj|solutionrelative:paymentprocessing.api\\contracts\\requests\\createscheduleitemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D88A22-1321-0711-C16B-BA4220FB5AEC}|PaymentProcessing.Application\\PaymentProcessing.Application.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.application\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D88A22-1321-0711-C16B-BA4220FB5AEC}|PaymentProcessing.Application\\PaymentProcessing.Application.csproj|solutionrelative:paymentprocessing.application\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D88A22-1321-0711-C16B-BA4220FB5AEC}|PaymentProcessing.Application\\PaymentProcessing.Application.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.application\\models\\paymenttablerow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D88A22-1321-0711-C16B-BA4220FB5AEC}|PaymentProcessing.Application\\PaymentProcessing.Application.csproj|solutionrelative:paymentprocessing.application\\models\\paymenttablerow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE79DCF1-E7B0-27EE-DBD8-7EA2540DCA7D}|PaymentProcessing.Core\\PaymentProcessing.Core.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.core\\models\\paymentscheduleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE79DCF1-E7B0-27EE-DBD8-7EA2540DCA7D}|PaymentProcessing.Core\\PaymentProcessing.Core.csproj|solutionrelative:paymentprocessing.core\\models\\paymentscheduleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE79DCF1-E7B0-27EE-DBD8-7EA2540DCA7D}|PaymentProcessing.Core\\PaymentProcessing.Core.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.core\\models\\paymentreceipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE79DCF1-E7B0-27EE-DBD8-7EA2540DCA7D}|PaymentProcessing.Core\\PaymentProcessing.Core.csproj|solutionrelative:paymentprocessing.core\\models\\paymentreceipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE79DCF1-E7B0-27EE-DBD8-7EA2540DCA7D}|PaymentProcessing.Core\\PaymentProcessing.Core.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.core\\interfaces\\repositories\\ipaymentschedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE79DCF1-E7B0-27EE-DBD8-7EA2540DCA7D}|PaymentProcessing.Core\\PaymentProcessing.Core.csproj|solutionrelative:paymentprocessing.core\\interfaces\\repositories\\ipaymentschedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE79DCF1-E7B0-27EE-DBD8-7EA2540DCA7D}|PaymentProcessing.Core\\PaymentProcessing.Core.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.core\\interfaces\\repositories\\ipaymentreceiptrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE79DCF1-E7B0-27EE-DBD8-7EA2540DCA7D}|PaymentProcessing.Core\\PaymentProcessing.Core.csproj|solutionrelative:paymentprocessing.core\\interfaces\\repositories\\ipaymentreceiptrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE79DCF1-E7B0-27EE-DBD8-7EA2540DCA7D}|PaymentProcessing.Core\\PaymentProcessing.Core.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.core\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE79DCF1-E7B0-27EE-DBD8-7EA2540DCA7D}|PaymentProcessing.Core\\PaymentProcessing.Core.csproj|solutionrelative:paymentprocessing.core\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.dataaccess\\configurations\\paymentscheduleconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|solutionrelative:paymentprocessing.dataaccess\\configurations\\paymentscheduleconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.dataaccess\\configurations\\paymentreceiptconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|solutionrelative:paymentprocessing.dataaccess\\configurations\\paymentreceiptconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.dataaccess\\entities\\paymentscheduleentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|solutionrelative:paymentprocessing.dataaccess\\entities\\paymentscheduleentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.dataaccess\\entities\\paymentreceiptentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|solutionrelative:paymentprocessing.dataaccess\\entities\\paymentreceiptentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|c:\\users\\r4zyj\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\testtask.rosa.sysuev.v.d\\paymentprocessing.sysuev.v.d\\paymentprocessing.dataaccess\\repositories\\paymentschedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CCDA70-9323-E66C-1585-63F3C6C14C23}|PaymentProcessing.DataAccess\\PaymentProcessing.DataAccess.csproj|solutionrelative:paymentprocessing.dataaccess\\repositories\\paymentschedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PaymentDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Migrations\\PaymentDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.DataAccess\\Migrations\\PaymentDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Migrations\\PaymentDbContextModelSnapshot.cs",
+              "RelativeToolTip": "PaymentProcessing.DataAccess\\Migrations\\PaymentDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:53:50.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260618233744_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Migrations\\20260618233744_InitialCreate.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.DataAccess\\Migrations\\20260618233744_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Migrations\\20260618233744_InitialCreate.cs",
+              "RelativeToolTip": "PaymentProcessing.DataAccess\\Migrations\\20260618233744_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:53:40.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.API\\appsettings.json",
+              "RelativeDocumentMoniker": "PaymentProcessing.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.API\\appsettings.json",
+              "RelativeToolTip": "PaymentProcessing.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-18T23:51:12.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.API\\Program.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.API\\Program.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.API\\Program.cs",
+              "RelativeToolTip": "PaymentProcessing.API\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:51:03.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.API\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.API\\Controllers\\PaymentsController.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.API\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "PaymentProcessing.API\\Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAA0wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:50:28.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PaymentTableRowResponse.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.API\\Contracts\\Responses\\PaymentTableRowResponse.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.API\\Contracts\\Responses\\PaymentTableRowResponse.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.API\\Contracts\\Responses\\PaymentTableRowResponse.cs",
+              "RelativeToolTip": "PaymentProcessing.API\\Contracts\\Responses\\PaymentTableRowResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:50:23.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterPaymentRequest.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.API\\Contracts\\Requests\\RegisterPaymentRequest.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.API\\Contracts\\Requests\\RegisterPaymentRequest.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.API\\Contracts\\Requests\\RegisterPaymentRequest.cs",
+              "RelativeToolTip": "PaymentProcessing.API\\Contracts\\Requests\\RegisterPaymentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:50:14.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateScheduleItemRequest.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.API\\Contracts\\Requests\\CreateScheduleItemRequest.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.API\\Contracts\\Requests\\CreateScheduleItemRequest.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.API\\Contracts\\Requests\\CreateScheduleItemRequest.cs",
+              "RelativeToolTip": "PaymentProcessing.API\\Contracts\\Requests\\CreateScheduleItemRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:50:09.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.Application\\Services\\PaymentService.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.Application\\Services\\PaymentService.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.Application\\Services\\PaymentService.cs",
+              "RelativeToolTip": "PaymentProcessing.Application\\Services\\PaymentService.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:49:27.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentReceiptRepository.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Repositories\\PaymentReceiptRepository.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.DataAccess\\Repositories\\PaymentReceiptRepository.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Repositories\\PaymentReceiptRepository.cs",
+              "RelativeToolTip": "PaymentProcessing.DataAccess\\Repositories\\PaymentReceiptRepository.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:48:12.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PaymentTableRow.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.Application\\Models\\PaymentTableRow.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.Application\\Models\\PaymentTableRow.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.Application\\Models\\PaymentTableRow.cs",
+              "RelativeToolTip": "PaymentProcessing.Application\\Models\\PaymentTableRow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:49:22.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PaymentScheduleItem.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.Core\\Models\\PaymentScheduleItem.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.Core\\Models\\PaymentScheduleItem.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.Core\\Models\\PaymentScheduleItem.cs",
+              "RelativeToolTip": "PaymentProcessing.Core\\Models\\PaymentScheduleItem.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:49:15.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PaymentReceipt.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.Core\\Models\\PaymentReceipt.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.Core\\Models\\PaymentReceipt.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.Core\\Models\\PaymentReceipt.cs",
+              "RelativeToolTip": "PaymentProcessing.Core\\Models\\PaymentReceipt.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:49:07.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IPaymentScheduleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.Core\\Interfaces\\Repositories\\IPaymentScheduleRepository.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.Core\\Interfaces\\Repositories\\IPaymentScheduleRepository.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.Core\\Interfaces\\Repositories\\IPaymentScheduleRepository.cs",
+              "RelativeToolTip": "PaymentProcessing.Core\\Interfaces\\Repositories\\IPaymentScheduleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:49:00.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IPaymentReceiptRepository.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.Core\\Interfaces\\Repositories\\IPaymentReceiptRepository.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.Core\\Interfaces\\Repositories\\IPaymentReceiptRepository.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.Core\\Interfaces\\Repositories\\IPaymentReceiptRepository.cs",
+              "RelativeToolTip": "PaymentProcessing.Core\\Interfaces\\Repositories\\IPaymentReceiptRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:48:58.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PaymentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.Core\\Enums\\PaymentStatus.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.Core\\Enums\\PaymentStatus.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.Core\\Enums\\PaymentStatus.cs",
+              "RelativeToolTip": "PaymentProcessing.Core\\Enums\\PaymentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:48:54.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PaymentScheduleConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Configurations\\PaymentScheduleConfiguration.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.DataAccess\\Configurations\\PaymentScheduleConfiguration.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Configurations\\PaymentScheduleConfiguration.cs",
+              "RelativeToolTip": "PaymentProcessing.DataAccess\\Configurations\\PaymentScheduleConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:48:40.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PaymentReceiptConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Configurations\\PaymentReceiptConfiguration.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.DataAccess\\Configurations\\PaymentReceiptConfiguration.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Configurations\\PaymentReceiptConfiguration.cs",
+              "RelativeToolTip": "PaymentProcessing.DataAccess\\Configurations\\PaymentReceiptConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:48:37.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PaymentScheduleEntity.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Entities\\PaymentScheduleEntity.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.DataAccess\\Entities\\PaymentScheduleEntity.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Entities\\PaymentScheduleEntity.cs",
+              "RelativeToolTip": "PaymentProcessing.DataAccess\\Entities\\PaymentScheduleEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:48:34.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PaymentReceiptEntity.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Entities\\PaymentReceiptEntity.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.DataAccess\\Entities\\PaymentReceiptEntity.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Entities\\PaymentReceiptEntity.cs",
+              "RelativeToolTip": "PaymentProcessing.DataAccess\\Entities\\PaymentReceiptEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:48:28.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PaymentScheduleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Repositories\\PaymentScheduleRepository.cs",
+              "RelativeDocumentMoniker": "PaymentProcessing.DataAccess\\Repositories\\PaymentScheduleRepository.cs",
+              "ToolTip": "C:\\Users\\r4zyj\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\vs\\TestTask.Rosa.Sysuev.V.D\\PaymentProcessing.Sysuev.V.D\\PaymentProcessing.DataAccess\\Repositories\\PaymentScheduleRepository.cs",
+              "RelativeToolTip": "PaymentProcessing.DataAccess\\Repositories\\PaymentScheduleRepository.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T23:48:19.238Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
